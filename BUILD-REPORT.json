@@ -1,8 +1,8 @@
 {
   "anchor": "n/a (program/v1 text entry; no drand anchor used)",
   "authorship_estimate_pct": 95,
-  "checks_passed": "pending makefun check (run after push)",
-  "commit": "pending-first-commit",
+  "checks_passed": "4 passed, 1 failed, 14 skipped, 5 checked at submission (makefun check, fresh kit CLI). Passes: competition_open, snapshot, license_osi (MIT), entrypoint (main.ts/node22). Fail: transcripts_present only — expected at builder stage; coordinator bundles transcripts + submits. Repo About verified live: PUBLIC, homepage + 4 topics set.",
+  "commit": "9f50bf5eb944a2dfd9de5c0c27ef5ae01b116703",
   "competition": "u-azazex-bitcoin-price-call-one-number-one-case-95e06b78",
   "cutoff_gap": "n/a blind rounds; final heat takes top 500 dev entrants of 261-entry field, so a valid entry almost certainly goes on",
   "dev_rank": "n/a blind rounds",
@@ -44,7 +44,7 @@
   },
   "red_team_items": "10 examined, 1 fixed, 3 accepted with reason, 6 confirmed pass",
   "tiebreak_metric": "text bytes: 245 bytes (smaller is better on exact rate tie, then earlier receipt)",
-  "time_used_min": 20,
+  "time_used_min": 18,
   "title": "btc-price-call-20261205",
   "total_final_time_s": "<2s per run (well under 60s sandbox limit)"
 }
