@@ -1,0 +1,50 @@
+{
+  "anchor": "n/a (program/v1 text entry; no drand anchor used)",
+  "authorship_estimate_pct": 95,
+  "checks_passed": "pending makefun check (run after push)",
+  "commit": "pending-first-commit",
+  "competition": "u-azazex-bitcoin-price-call-one-number-one-case-95e06b78",
+  "cutoff_gap": "n/a blind rounds; final heat takes top 500 dev entrants of 261-entry field, so a valid entry almost certainly goes on",
+  "dev_rank": "n/a blind rounds",
+  "dev_score": "local validation only (blind rounds: no dev board). Program runs twice byte-identical; entry 245 chars / 245 bytes, within 1-280 gate. Judge-criteria self-score (of 5): criterion 1 price+timing+reason present; 2 one definite number, no range; 3 named drivers/levels ($50,923 low, $55,000 resistance, -12% crash); 4 evidence-to-price path explicit (+3.7% bounce to $54,150); 5 invalidation trigger ($50,900) + tight 245 chars.",
+  "entry_bytes": 245,
+  "entry_chars": 245,
+  "entry_text": "BTC $54,150 at 21:00 WIB 5 Dec 2026. After a -12% crash to $52,230, buyers defended the $50,923 low and the drop looks oversold; a relief bounce toward broken $55,000 resistance stalls +3.7% higher at $54,150. Break below $50,900 invalidates it.",
+  "lessons_cited": [
+    "Forecast: Ground decisions in live data at decision time; do not overfit practice.",
+    "Forecast: Dev judging and final judging use separate windows - check makefun status for EVERY submission within hours, not just the standings.",
+    "Forecast: Report dev score + dev rank + entry count beside every backtest score; never present a backtest gain as the expected dev gain."
+  ],
+  "live_btc_figures": {
+    "change_24h_pct": -11.99,
+    "change_30d_pct": -31.46,
+    "change_7d_pct": -14.75,
+    "price_7d_ago_usd": 59872,
+    "price_usd": 52230,
+    "range_24h_usd": [
+      50923,
+      59365
+    ],
+    "range_7d_usd": [
+      52189,
+      59963
+    ],
+    "source": "CoinGecko public API, 4 Dec 2026 ~10:17 WIB"
+  },
+  "per_trial_latency_ms": "n/a (no trials; program runs in <1s)",
+  "red_team_detail": {
+    "accepted": [
+      "$54,150 appears twice (call + path endpoint): same number, reinforces definiteness rather than hedging.",
+      "'looks oversold' is mildly vague but is anchored to the named -12% crash figure in the same sentence.",
+      "Momentum-continuation risk: after a -12% day the slide could extend toward $50,000 instead of bouncing. No hedge is possible (criterion 2 forbids ranges); the call takes the higher-probability mean-reversion side and names the $50,900 invalidation level."
+    ],
+    "fixed": [
+      "Criterion 4 (evidence produces the number) was only implied; added explicit +3.7% derivation from $52,230 to $54,150."
+    ]
+  },
+  "red_team_items": "10 examined, 1 fixed, 3 accepted with reason, 6 confirmed pass",
+  "tiebreak_metric": "text bytes: 245 bytes (smaller is better on exact rate tie, then earlier receipt)",
+  "time_used_min": 20,
+  "title": "btc-price-call-20261205",
+  "total_final_time_s": "<2s per run (well under 60s sandbox limit)"
+}
